@@ -3,6 +3,42 @@
   <channel>
     <title>Golden Browser</title>
     <item>
+      <title>0.11.0</title>
+      <pubDate>Fri, 04 Dec 2026 10:40:12 GMT</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/golden-browser/homebrew-tap/releases/tag/v0.11.0</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+### Added
+
+- The review's PR search takes a PR link pasted from the browser, from GitHub, GitLab or Azure DevOps, and opens that PR. A link to another repository's PR says so.
+
+### Changed
+
+- Pixel diffs are built into the app and are about 3 times faster. odiff is no longer needed, so you can uninstall it, and the banner asking for it is gone.
+
+- Reviews are ready much sooner. Working out how much each golden changed took half a second for a PR with 206 changed goldens, down from 5 seconds.
+
+- Images from git history load faster, most of all when many load at once.
+
+- Flagging a golden in a review moves on to the next unviewed one, as "Mark viewed" does.
+
+- At 100% zoom, the next golden or variant opens centred instead of at its top left corner, until you pan or zoom. Double-clicking the preview centres the image at 100% too.
+
+- Fit or 100% zoom is remembered when a project opens again.
+
+- The sidebar filter shows only the goldens whose path contains what you typed, when there are any. Looser matches, with the letters spread across the path, show only when nothing contains it, so a short word like "pin" no longer matches nearly every golden.
+
+### Fixed
+
+- The number of changed pixels matches what Flutter's golden tests count: a pixel whose only change is its transparency counts as changed. Before, such goldens could show fewer changed pixels than the failing test reported.
+
+- A golden or variant of a different size than the one before no longer opens off screen. Zoomed in, it shows the same part of itself; where it fits, it's centred.
+]]></description>
+      <enclosure url="https://github.com/golden-browser/homebrew-tap/releases/download/v0.11.0/golden-browser-0.11.0%2B38-macos.zip" length="23284010" type="application/octet-stream" sparkle:edSignature="Vlfxv/1t2xsQhYypxoahA4RBKu5fBAnBoN7vp5MI+KrS7X3y3e0tG4s9iZ0JSS5ZMcR4P8t3/axP/3TbXXCTBQ=="/>
+    </item>
+    <item>
       <title>0.10.0</title>
       <pubDate>Mon, 23 Nov 2026 17:02:42 GMT</pubDate>
       <sparkle:version>37</sparkle:version>
