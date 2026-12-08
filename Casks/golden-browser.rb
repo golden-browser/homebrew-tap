@@ -8,8 +8,8 @@ cask "golden-browser" do
   # NOTE: the build number is the GitHub Actions run number of the release
   # job, not something derived from the tag or from pubspec.yaml. Read it off
   # the published asset's filename rather than assuming it increments by one.
-  version "0.11.0,38"
-  sha256 "71054004afbf69d0cbeda1ed21666e1695eb34d3bf8ffdf406c2d70c7ae0472c"
+  version "0.12.0,39"
+  sha256 "38006daa1145f5d85efc56e50e809d8d03fdc2e54045dcc13b66abc8dd1063bc"
 
   auto_updates true
 

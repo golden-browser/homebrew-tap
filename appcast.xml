@@ -3,6 +3,34 @@
   <channel>
     <title>Golden Browser</title>
     <item>
+      <title>0.12.0</title>
+      <pubDate>Tue, 08 Dec 2026 14:09:30 GMT</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/golden-browser/homebrew-tap/releases/tag/v0.12.0</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown"><![CDATA[
+### Added
+
+- A PR review on GitHub keeps Viewed in step with the PR's "Viewed" files on GitHub, both ways: marking a golden Viewed marks its files viewed on the PR, and files you mark viewed there show as Viewed here. A popover says so the first time; you can turn it off for a project in Project settings.
+
+- Right-clicking a golden or folder in the sidebar, a grid tile, a variant chip, a breadcrumb or the path under the preview offers to copy its path, relative to the project or full. For a golden with several variants, it's the folder they're in.
+
+### Changed
+
+- Comparing shows B, the older side, first: on the left, on top when stacked, and before the slider's seam, so the newer side is on the right as in a diff.
+
+- A review's sidebar says "deleted" for a golden the review deletes, as the grid does, instead of "removed".
+
+### Fixed
+
+- A review's sidebar, ordered "Most changed first", lists new and deleted goldens above those with every pixel changed, as the grid's "Biggest change first" does.
+
+- The grid's "Biggest change first" lists a golden whose diff failed, such as one whose Git LFS download failed, last instead of first.
+]]></description>
+      <enclosure url="https://github.com/golden-browser/homebrew-tap/releases/download/v0.12.0/golden-browser-0.12.0%2B39-macos.zip" length="23335704" type="application/octet-stream" sparkle:edSignature="nwWOSm6KwhKy8xovj3dWwZ5uP7An4Xk3mqmVVFZncPGkJ6LZnxpqWl4YqNMooz0omT9bu/ys1+/vpreCjJWhAw=="/>
+    </item>
+    <item>
       <title>0.11.0</title>
       <pubDate>Fri, 04 Dec 2026 10:40:12 GMT</pubDate>
       <sparkle:version>38</sparkle:version>
